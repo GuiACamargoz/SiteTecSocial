@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aquecedor Solar de Baixo Custo</title>
+    
+    <!-- Fontes do Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Ícones Feather -->
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+<body>
+
+    <header class="header">
+        <nav class="container navbar">
+            <a href="#home" class="logo">Aquecedor Solar</a>
+            <ul class="nav-links">
+                <li><a href="#problema">O Problema</a></li>
+                <li><a href="#solucao">A Solução</a></li>
+                <li><a href="#beneficios">Benefícios</a></li>
+                <li><a href="#depoimentos">Vídeo</a></li>
+                <li><a href="#calculadora">Calculadora</a></li>
+            </ul>
+            <div class="hamburger">
+                <i data-feather="menu"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Home -->
+        <section id="home">
+            <div class="container home-content fade-in">
+                <h1>Aquecedor Solar de Baixo Custo</h1>
+                <p>Tecnologia social para economizar energia e cuidar do planeta.</p>
+                <a href="#problema" class="btn">Saiba Mais</a>
+            </div>
+        </section>
+
+        <!-- Seção O Problema -->
+        <section id="problema">
+            <div class="container fade-in">
+                <h2>O alto custo da energia elétrica</h2>
+                <p>O chuveiro elétrico é um dos maiores vilões da conta de luz, representando um gasto enorme para famílias e um grande impacto no meio ambiente.</p>
+                <div class="problema-cards">
+                    <div class="card">
+                        <i data-feather="dollar-sign" width="48" height="48"></i>
+                        <h3>Contas Elevadas</h3>
+                        <p>Aumenta sua conta de luz em até 40% todos os meses.</p>
+                    </div>
+                    <div class="card">
+                        <i data-feather="thermometer" width="48" height="48"></i>
+                        <h3>Impacto Ambiental</h3>
+                        <p>O consumo excessivo sobrecarrega o sistema elétrico e o planeta.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção A Solução -->
+        <section id="solucao">
+            <div class="container solucao-grid fade-in">
+                <div class="solucao-img">
+                    <img src="assets/aquecedor.jpg" alt="Esquema do aquecedor solar de baixo custo">
+                </div>
+                <div class="solucao-texto">
+                    <h2>Uma solução simples e eficiente</h2>
+                    <p>Nosso aquecedor utiliza materiais recicláveis e de baixo custo para aquecer a água com a energia do sol, de forma totalmente gratuita e sustentável.</p>
+                    <ul class="destaques">
+                        <li><i data-feather="check-circle"></i> Aquece até 250L de água por dia</li>
+                        <li><i data-feather="check-circle"></i> Temperatura entre 45–55 °C</li>
+                        <li><i data-feather="check-circle"></i> Economia de até 80% no custo do banho</li>
+                        <li><i data-feather="check-circle"></i> Retorno financeiro em menos de 2 anos</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Benefícios -->
+        <section id="beneficios">
+            <div class="container fade-in">
+                <h2>Vantagens para todos</h2>
+                <div class="beneficios-grid">
+                    <div class="beneficio-item">
+                        <i data-feather="trending-down" width="48" height="48"></i>
+                        <h3>Economia Real</h3>
+                        <p>Reduza drasticamente sua conta de energia todos os meses.</p>
+                    </div>
+                    <div class="beneficio-item">
+                        <i data-feather="leaf" width="48" height="48"></i>
+                        <h3>Sustentabilidade</h3>
+                        <p>Use energia limpa e renovável, ajudando o meio ambiente.</p>
+                    </div>
+                    <div class="beneficio-item">
+                        <i data-feather="users" width="48" height="48"></i>
+                        <h3>Acessibilidade</h3>
+                        <p>Tecnologia social acessível para famílias de baixa renda.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção Vídeo e Depoimentos -->
+        <section id="depoimentos">
+            <div class="container fade-in">
+                <h2>Veja como funciona na prática</h2>
+                <div class="video-container">
+                    <video controls width="100%">
+                        <source src="assets/video/Conheça o Aquecedor Solar de Baixo Custo, que está no Sustentar UFMG.mp4" type="video/mp4">
+                        Seu navegador não suporta a tag de vídeo.
+                    </video>
+                </div>
+                <p class="depoimento-frase">"Já instalamos milhares de sistemas em todo o Brasil, mudando a vida de muitas famílias."</p>
+            </div>
+        </section>
+
+        <!-- Seção Calculadora -->
+        <section id="calculadora">
+            <div class="container fade-in">
+                <h2>Quanto você pode economizar por ano?</h2>
+                <p>Insira o valor médio da sua conta de luz mensal e descubra o potencial de economia.</p>
+                <div class="calculadora-box">
+                    <input type="text" id="valorConta" placeholder="Ex: 150,00">
+                    <button id="calcularBtn" class="btn">Calcular Economia</button>
+                    <div class="resultado-economia">
+                        <p>Sua economia anual pode chegar a:</p>
+                        <span id="resultado">R$ 0,00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <h3>Pronto para economizar e ajudar o planeta?</h3>
+            <p>Entre em contato com nossos parceiros para saber como instalar o seu.</p>
+            <a href="#" class="btn">Quero Saber Como Instalar</a>
+            <p class="copyright">© 2025 Aquecedor Solar de Baixo Custo. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- CORREÇÃO: O nome do arquivo foi ajustado de 'script.js' para 'scripts.js' -->
+    <script src="js/scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,393 @@
+/* CSS Reset e Variáveis de Cor */
+:root {
+    --verde-claro: #A8D5BA;
+    --azul-claro: #D0E8F2;
+    --amarelo-energia: #FFD966;
+    --cinza-claro: #F5F5F5;
+    --preto-suave: #222222;
+    --branco: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--branco);
+    color: var(--preto-suave);
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+section {
+    padding: 6rem 0;
+}
+
+/* Animação de Fade-in */
+.fade-in-prepare {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in-prepare.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Cabeçalho e Navegação */
+.header {
+    background-color: var(--branco);
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    color: var(--preto-suave);
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--preto-suave);
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--verde-claro);
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+/* Seção Home */
+#home {
+    background-color: var(--azul-claro);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.home-content {
+    max-width: 800px;
+}
+
+#home h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+#home p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    background-color: var(--amarelo-energia);
+    color: var(--preto-suave);
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    display: inline-block;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Seção Problema */
+#problema {
+    background-color: var(--cinza-claro);
+    text-align: center;
+}
+
+#problema h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+#problema > .container > p {
+    max-width: 700px;
+    margin: 0 auto 3rem auto;
+    font-size: 1.1rem;
+}
+
+.problema-cards {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: var(--branco);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    width: 300px;
+    text-align: center;
+}
+
+.card i {
+    color: var(--amarelo-energia);
+    margin-bottom: 1rem;
+}
+
+.card h3 {
+    margin-bottom: 0.5rem;
+}
+
+/* Seção Solução */
+.solucao-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 4rem;
+}
+
+.solucao-grid img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+#solucao h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.destaques {
+    list-style: none;
+    margin-top: 2rem;
+}
+
+.destaques li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.destaques li i {
+    color: var(--verde-claro);
+}
+
+/* Seção Benefícios */
+#beneficios {
+    background-color: var(--verde-claro);
+    color: var(--preto-suave);
+    text-align: center;
+}
+
+#beneficios h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+}
+
+.beneficios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.beneficio-item {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.beneficio-item i {
+    margin-bottom: 1rem;
+}
+
+.beneficio-item h3 {
+    margin-bottom: 0.5rem;
+}
+
+/* Seção Vídeo e Depoimentos */
+#depoimentos {
+    background-color: var(--cinza-claro);
+}
+
+#depoimentos h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.video-container {
+    max-width: 800px;
+    margin: 0 auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.depoimento-frase {
+    text-align: center;
+    margin-top: 2rem;
+    font-style: italic;
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Seção Calculadora */
+#calculadora {
+    background-color: var(--azul-claro);
+    text-align: center;
+}
+
+#calculadora h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+#calculadora > .container > p {
+    margin-bottom: 2rem;
+}
+
+.calculadora-box {
+    background: var(--branco);
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.calculadora-box input {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.resultado-economia {
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    min-height: 50px;
+}
+
+#resultado {
+    color: var(--verde-claro);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--preto-suave);
+    color: var(--branco);
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.footer h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.footer p {
+    margin-bottom: 2rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer .btn {
+    margin-bottom: 3rem;
+}
+
+.footer .copyright {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    margin-bottom: 0;
+}
+
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .nav-links {
+        position: fixed;
+        right: 0;
+        top: 0;
+        background: var(--branco);
+        height: 100vh;
+        width: 60%;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transform: translateX(100%);
+        transition: transform 0.3s ease-in-out;
+    }
+
+    .nav-links.nav-active {
+        transform: translateX(0);
+    }
+
+    .hamburger {
+        display: block;
+        z-index: 101; /* Garante que o ícone fique acima do menu */
+    }
+
+    .hamburger i {
+        color: var(--preto-suave);
+    }
+    
+    #home h1 {
+        font-size: 2.5rem;
+    }
+
+    .solucao-grid {
+        grid-template-columns: 1fr;
+    }
+}
